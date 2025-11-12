@@ -1,0 +1,330 @@
+nav{
+    background-color: #fff !important;
+}
+.logo{
+    margin-top: 5%;
+    width: 33vh;
+}
+#navbarNav ul li a{
+    font-family: new york small;
+font-size: 20px;
+font-weight: 600;
+line-height: 34px;
+letter-spacing: 0.12em;
+text-align: center;
+
+}
+.content{
+    width: 100%;
+    height: 100%;
+}
+.img-content{
+    width: 70%;
+    height: 30%;
+    margin-left: 15% ;
+    text-align: center;
+    margin-top: 5%;
+}
+.img-text{
+    margin: auto;
+    text-align: center;
+}
+.img-text img{
+    margin: auto;
+    text-align: center;
+    width: 80%;
+}
+.img-text h1{
+    font-family: New York Extra Large;
+font-size: 54px;
+font-weight: 700;
+line-height: 54px;
+text-align: center;
+
+}
+.img-text p{
+    font-size: 20px;
+    font-weight: 400;
+}
+.row hr{
+    width: 80%;
+    background-color: black;
+    height: 3px;
+    text-align: center;
+    margin: auto;
+    opacity: 1;
+    margin-left: 10%;
+}
+
+
+.content-text .writer-logo{
+    margin-left: 10%;
+}
+.row .container-text {
+    width: 80%;
+    height: 350vh;
+    margin: auto;
+}
+.row .container-text .writer-details{
+    margin-left: 5%;
+    width: 15%;
+    height: 10vh;
+}
+.row .container-text .writer-logo{
+    width: 10%;
+    height: 10vh;
+}
+i{
+    font-size: 25px;
+}
+.icon-parent{
+    border: 1px solid gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    height: 5vh;
+}
+.subject{
+    font-family: New York Medium;
+font-size: 20px;
+font-weight: 400;
+line-height: 34px;
+text-align: center;
+margin-top: 30px;
+}
+.subject .first-header{
+    font-family: SF Pro Display;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 51.2px;
+    text-align: left;
+}
+.subject .subject-text p{
+    font-family: SF Pro Text;
+font-size: 16px;
+font-weight: 500;
+line-height: 22.4px;
+text-align: center;
+}
+.subject .text-two , .text-three{
+    font-family: New York Medium;
+font-size: 20px;
+font-weight: 400;
+line-height: 34px;
+text-align: left;
+
+}
+.header-list{
+    font-family: New York Medium;
+font-size: 20px;
+font-weight: 400;
+line-height: 34px;
+text-align: left;
+}
+.list{
+    width: 100%;
+    height: 50%;
+}
+.text-four{
+    font-family: New York Medium;
+font-size: 20px;
+font-weight: 400;
+line-height: 34px;
+text-align: left;
+}
+.thanks{
+    font-family: New York Medium;
+font-size: 20px;
+font-weight: 400;
+line-height: 34px;
+text-align: left;
+
+}
+.share-box{
+    width: 100%;
+}
+.sharing{
+    width:50%;
+    height: 20%;
+    margin: auto;
+}
+.border-box{
+    border: 1px solid #EAEAEA;
+    padding: 10px;
+    text-align: center;
+}
+.tags{
+font-size: 16px;
+font-weight: 500;
+line-height: 19.09px;
+letter-spacing: 0.03em;
+text-align: left;
+}
+.tags span{
+    font-family: SF Pro Text;
+font-size: 20px;
+font-weight: 500;
+text-align: left;
+}
+.tags span a{
+    color: black;
+}
+.line-eye{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.line-eye .line{
+width: 10vh;
+height: 20vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.line-eye .eye{
+width: 10vh;
+height: 20vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.head-text{
+    font-family: New York Extra Large;
+font-size: 44px;
+font-weight: 700;
+line-height: 52.51px;
+text-align: center;
+}
+
+.row .card{
+    border-style: none;
+    width: 30%;
+    margin: auto;
+}
+.row .card .card-body .card-text{
+    font-family: SF Pro Display;
+font-size: 22px;
+font-weight: 500;
+line-height: 26.4px;
+text-align: center;
+}
+.last-box{
+    width: 100%;
+    height: 70vh;
+    margin: auto;
+    position: relative;
+
+}
+.last-box .white-box{
+    width: 60vh;
+    height: 30vh;
+    margin: auto;
+    background-color: #fff;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    border: 1px solid black;
+}
+.last-box .black-box{
+    width: 60vh;
+    height: 30vh;
+    margin: auto;
+    background-color: black;
+    position: absolute;
+    left: 50%;
+    top: 48%;
+    transform: translate(-50%, -50%);
+}
+.last-box .white-box h3{
+    font-family: New York Extra Large;
+font-size: 36px;
+font-weight: 700;
+line-height: 28px;
+text-align: center;
+margin-top: 20px;
+}
+.last-box .white-box p{
+    font-family: SF Pro Text;
+font-size: 18px;
+font-weight: 400;
+line-height: 28px;
+text-align: center;
+margin-top: 20px;
+}
+.last-box .white-box img{
+    width: 80%;
+    height: 20%;
+    margin-left: 10%;
+}
+
+footer{
+    width: 100%;
+    height: 60vh;
+    background-color: black;
+}
+footer marquee{
+    width: 100%;
+    height: 10vh;
+    margin: 0% !important;
+}
+.footer-go{
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: #fff;
+}
+footer marquee .row{
+    height: 100%;
+}
+footer .footer-img{
+    width: 100%;
+    height: 20vh;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+footer .footer-text p{
+    font-family: New York Small;
+font-size: 16px;
+font-weight: 400;
+line-height: 15px;
+text-align: center;
+color: #FFFFFF;
+}
+footer .icons{
+    text-align: center;
+    margin-top: 30px;
+}
+footer .footer-rights{
+    text-align: center;
+    color: white;
+    margin-top: 50px;
+}
+@media only screen and (max-width: 600px) {
+    body {
+    width: 150%;
+    }
+    footer{
+        width: 120%;
+        height: 90vh;
+    }
+    .subject-img img{
+        width: 60vh;
+    }
+    .row .container-text .writer-logo{
+        width: 20%;
+    }
+    .row .container-text .writer-details{
+        width: 40%;
+    }
+    .row .container-text .icon-parent{
+        width: 100%;
+    }
+}
